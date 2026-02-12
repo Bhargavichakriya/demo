@@ -1,0 +1,606 @@
+2025-11-27 10:05:26.725 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:05:26.734 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:05:26.736 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.736 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.736 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.736 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.737 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.737 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.742 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-11-27 10:05:26.748 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:05:26.749 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.750 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:05:26.750 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.750 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.751 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.751 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.753 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.753 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.753 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.753 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.755 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.755 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.755 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.755 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.757 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.760 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-11-27 10:05:26.761 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.761 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.761 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:05:26.761 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:05:26.766 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse-728635545\testng-customsuite.xml
+
+2025-11-27 10:05:26.776 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 10:05:26.790 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:05:27.574 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:05:27.584 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:05:28.343 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:05:28.357 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 10:05:28.376 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:05:43.859 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 10:05:43.859 INFO  com.medworld.pages.LoginPage - Entering email: autoTest@gmail.com
+2025-11-27 10:05:59.347 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:05:59.347 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:06:00.384 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:06:00.440 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:06:00.524 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2af69643: 57 ms
+2025-11-27 10:06:00.536 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4fc3c165: 11 ms
+2025-11-27 10:06:00.545 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@43045f9f: 8 ms
+2025-11-27 10:06:00.550 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2849434b: 5 ms
+2025-11-27 10:06:00.559 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3c5dbdf8: 9 ms
+2025-11-27 10:06:00.559 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@352c44a8: 0 ms
+2025-11-27 10:07:17.016 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.018 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.021 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.021 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.021 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.021 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.022 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.022 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.025 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:07:17.030 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:07:17.031 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.031 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.032 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.032 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.032 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.032 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.033 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.035 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.035 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.035 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.036 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.038 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:07:17.040 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-27 10:07:17.042 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.042 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.042 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:07:17.042 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:07:17.047 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse-1941348754\testng-customsuite.xml
+
+2025-11-27 10:07:17.057 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 1 ms.
+2025-11-27 10:07:17.068 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:07:17.294 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:07:17.306 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:07:18.043 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:07:18.057 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 10:07:18.060 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:07:33.535 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 10:07:33.535 INFO  com.medworld.pages.LoginPage - Entering email: autoTest@gmail.com
+2025-11-27 10:07:48.984 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:07:48.984 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:08:03.960 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:08:04.013 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:08:04.100 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@55e2fe3c: 60 ms
+2025-11-27 10:08:04.113 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4743a322: 13 ms
+2025-11-27 10:08:04.121 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3a175162: 8 ms
+2025-11-27 10:08:04.127 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2b289ac9: 6 ms
+2025-11-27 10:08:04.136 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@126f1ba8: 8 ms
+2025-11-27 10:08:04.137 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3a08078c: 0 ms
+2025-11-27 10:10:24.466 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:10:24.469 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:10:24.472 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.472 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.472 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.472 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.473 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.473 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.476 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:10:24.482 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.483 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.485 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.485 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.485 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.485 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.488 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.488 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.488 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.488 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.490 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:10:24.491 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:10:24.491 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.491 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.492 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:10:24.492 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:10:24.496 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--332472918\testng-customsuite.xml
+
+2025-11-27 10:10:24.508 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 10:10:24.519 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:10:24.735 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:10:24.749 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:10:25.492 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:10:25.506 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:10:25.510 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:10:41.011 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:10:41.153 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:10:41.251 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@f1a45f8: 65 ms
+2025-11-27 10:10:41.265 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@5c9ac4cc: 14 ms
+2025-11-27 10:10:41.272 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3ac8cf9b: 6 ms
+2025-11-27 10:10:41.276 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4248e66b: 4 ms
+2025-11-27 10:10:41.283 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7a93b263: 6 ms
+2025-11-27 10:10:41.284 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@35178483: 0 ms
+2025-11-27 10:14:35.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:14:35.140 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.143 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.143 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.143 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.143 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.146 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:14:35.151 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:14:35.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.155 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.155 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.155 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.155 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:14:35.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:14:35.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:14:35.166 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse-1645276514\testng-customsuite.xml
+
+2025-11-27 10:14:35.177 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 10:14:35.190 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:14:35.406 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:14:35.421 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:14:36.166 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:14:37.554 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:14:37.556 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:14:52.600 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:14:52.744 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:14:52.833 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5edf2821: 57 ms
+2025-11-27 10:14:52.844 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4df39a88: 11 ms
+2025-11-27 10:14:52.850 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@55ec556: 6 ms
+2025-11-27 10:14:52.855 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3e6534e7: 4 ms
+2025-11-27 10:14:52.863 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@35178483: 8 ms
+2025-11-27 10:14:52.863 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@bd1111a: 0 ms
+2025-11-27 10:15:24.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.141 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.142 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.146 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 10:15:24.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-11-27 10:15:24.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.153 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.156 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.160 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:15:24.165 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-11-27 10:15:24.166 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.166 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.166 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:15:24.166 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:15:24.172 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--1257007033\testng-customsuite.xml
+
+2025-11-27 10:15:24.187 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-11-27 10:15:24.205 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:15:24.450 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:15:24.464 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:15:25.195 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:15:27.497 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 10:15:27.498 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:15:27.617 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:15:27.678 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:15:27.735 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 10:15:28.822 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 10:15:28.823 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 10:15:28.871 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 10:15:28.935 INFO  com.medworld.pages.LoginPage - Confirming logout...
+2025-11-27 10:15:29.066 INFO  com.medworld.tests.LoginTest - ===== TC01_validLogin Completed =====
+2025-11-27 10:15:29.074 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 10:15:29.074 INFO  com.medworld.pages.LoginPage - Entering email: autoTest@gmail.com
+2025-11-27 10:15:29.187 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:15:29.244 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:15:29.305 INFO  com.medworld.pages.LoginPage - Checking verification warning...
+2025-11-27 10:15:44.334 INFO  com.medworld.tests.LoginTest - Verification warning displayed: false
+2025-11-27 10:15:44.340 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:15:44.340 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:15:44.398 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:15:44.451 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:15:44.492 INFO  com.medworld.pages.LoginPage - Checking invalid credentials warning...
+2025-11-27 10:15:45.019 INFO  com.medworld.tests.LoginTest - Invalid credentials message displayed: true
+2025-11-27 10:15:45.019 INFO  com.medworld.tests.LoginTest - ===== TC03_invalidPassword Completed =====
+2025-11-27 10:15:45.022 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:15:45.179 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:15:45.255 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@10358c32: 58 ms
+2025-11-27 10:15:45.273 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1866da85: 16 ms
+2025-11-27 10:15:45.278 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@690bc15e: 5 ms
+2025-11-27 10:15:45.280 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@26221bad: 2 ms
+2025-11-27 10:15:45.287 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7dd611c8: 7 ms
+2025-11-27 10:15:45.287 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5d425813: 0 ms
+2025-11-27 10:16:53.550 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.553 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:16:53.554 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.554 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.556 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.556 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.556 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.556 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.560 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-11-27 10:16:53.565 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:16:53.566 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.566 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.566 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.567 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.567 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.567 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.568 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.568 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.568 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.568 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.570 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.572 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.572 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.572 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.573 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:16:53.575 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-27 10:16:53.576 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.576 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.576 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:16:53.576 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:16:53.581 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse-1808626231\testng-customsuite.xml
+
+2025-11-27 10:16:53.592 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-11-27 10:16:53.602 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:16:53.827 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:16:53.840 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:16:54.592 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:16:56.767 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 10:16:56.770 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:16:56.861 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:16:56.927 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:16:56.990 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 10:16:57.534 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 10:16:57.537 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 10:16:57.724 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 10:16:57.820 INFO  com.medworld.pages.LoginPage - Confirming logout...
+2025-11-27 10:16:57.942 INFO  com.medworld.tests.LoginTest - ===== TC01_validLogin Completed =====
+2025-11-27 10:16:57.946 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 10:16:57.946 INFO  com.medworld.pages.LoginPage - Entering email: autoTest@gmail.com
+2025-11-27 10:16:58.042 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:16:58.107 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:16:58.151 INFO  com.medworld.pages.LoginPage - Checking verification warning...
+2025-11-27 10:17:13.152 INFO  com.medworld.tests.LoginTest - Verification warning displayed: false
+2025-11-27 10:17:13.159 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:17:13.159 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:17:13.232 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:17:13.298 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:17:13.340 INFO  com.medworld.pages.LoginPage - Checking invalid credentials warning...
+2025-11-27 10:17:13.869 INFO  com.medworld.tests.LoginTest - Invalid credentials message displayed: true
+2025-11-27 10:17:13.870 INFO  com.medworld.tests.LoginTest - ===== TC03_invalidPassword Completed =====
+2025-11-27 10:17:13.871 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:17:14.018 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:17:14.098 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5412bfea: 60 ms
+2025-11-27 10:17:14.108 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4eb1c69: 10 ms
+2025-11-27 10:17:14.112 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1866da85: 4 ms
+2025-11-27 10:17:14.117 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3b1ed14b: 3 ms
+2025-11-27 10:17:14.122 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@181e72d3: 5 ms
+2025-11-27 10:17:14.122 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6ec7bce0: 0 ms
+2025-11-27 10:18:08.134 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.137 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-27 10:18:08.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.138 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.139 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.139 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.144 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-11-27 10:18:08.149 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 10:18:08.151 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.151 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.152 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.154 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.154 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.154 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.154 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.156 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.156 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.156 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.156 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.157 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 10:18:08.159 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-27 10:18:08.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 10:18:08.161 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 10:18:08.165 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--2034337728\testng-customsuite.xml
+
+2025-11-27 10:18:08.175 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 10:18:08.188 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 10:18:08.403 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 10:18:08.417 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 10:18:09.129 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 10:18:11.245 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 10:18:11.246 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:18:11.337 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:18:11.413 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:18:11.473 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 10:18:12.013 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 10:18:12.016 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 10:18:12.097 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 10:18:12.171 INFO  com.medworld.pages.LoginPage - Confirming logout...
+2025-11-27 10:18:12.282 INFO  com.medworld.tests.LoginTest - ===== TC01_validLogin Completed =====
+2025-11-27 10:18:12.286 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 10:18:12.286 INFO  com.medworld.pages.LoginPage - Entering email: auto1764136480974@gmail.com
+2025-11-27 10:18:12.400 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:18:12.491 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:18:12.553 INFO  com.medworld.pages.LoginPage - Checking verification warning...
+2025-11-27 10:18:13.592 INFO  com.medworld.tests.LoginTest - Verification warning displayed: true
+2025-11-27 10:18:13.592 INFO  com.medworld.tests.LoginTest - ===== TC02_unverifiedEmail Completed =====
+2025-11-27 10:18:13.605 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 10:18:13.605 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 10:18:13.671 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 10:18:13.723 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 10:18:13.760 INFO  com.medworld.pages.LoginPage - Checking invalid credentials warning...
+2025-11-27 10:18:14.290 INFO  com.medworld.tests.LoginTest - Invalid credentials message displayed: true
+2025-11-27 10:18:14.290 INFO  com.medworld.tests.LoginTest - ===== TC03_invalidPassword Completed =====
+2025-11-27 10:18:14.302 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 10:18:14.427 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 10:18:14.501 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5c60b0a0: 57 ms
+2025-11-27 10:18:14.502 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@5833f5cd: 1 ms
+2025-11-27 10:18:14.506 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@e4b6f47: 4 ms
+2025-11-27 10:18:14.510 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7808f638: 3 ms
+2025-11-27 10:18:14.514 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@73fc518f: 4 ms
+2025-11-27 10:18:14.514 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2de50ee4: 0 ms
+2025-11-27 12:01:47.973 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.975 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.977 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.978 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.978 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.978 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.979 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.979 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.982 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 12:01:47.988 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 12:01:47.990 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.991 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.991 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.991 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.992 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.992 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.993 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.993 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.993 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.993 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.995 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.995 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.995 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:47.995 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:47.996 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 12:01:47.999 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-27 12:01:48.000 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:48.000 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:48.000 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 12:01:48.000 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 12:01:48.005 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--209708859\testng-customsuite.xml
+
+2025-11-27 12:01:48.014 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 12:01:48.027 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 12:01:48.518 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 12:01:48.532 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 12:01:49.374 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 12:01:51.764 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 12:01:51.767 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 12:01:51.889 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 12:01:51.952 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 12:01:52.007 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 12:01:53.050 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 12:01:53.050 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 12:01:53.122 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 12:01:53.229 INFO  com.medworld.pages.LoginPage - Confirming logout...
+2025-11-27 12:01:53.316 INFO  com.medworld.tests.LoginTest - ===== TC01_validLogin Completed =====
+2025-11-27 12:01:53.331 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 12:01:53.333 INFO  com.medworld.pages.LoginPage - Entering email: auto1764136480974@gmail.com
+2025-11-27 12:01:53.455 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 12:01:53.521 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 12:01:53.570 INFO  com.medworld.pages.LoginPage - Checking verification warning...
+2025-11-27 12:01:54.603 INFO  com.medworld.tests.LoginTest - Verification warning displayed: true
+2025-11-27 12:01:54.603 INFO  com.medworld.tests.LoginTest - ===== TC02_unverifiedEmail Completed =====
+2025-11-27 12:01:54.614 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 12:01:54.614 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 12:01:54.676 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 12:01:54.724 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 12:01:54.771 INFO  com.medworld.pages.LoginPage - Checking invalid credentials warning...
+2025-11-27 12:01:55.305 INFO  com.medworld.tests.LoginTest - Invalid credentials message displayed: true
+2025-11-27 12:01:55.305 INFO  com.medworld.tests.LoginTest - ===== TC03_invalidPassword Completed =====
+2025-11-27 12:01:55.305 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 12:01:55.461 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 12:01:55.529 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@17f2dd85: 45 ms
+2025-11-27 12:01:55.529 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@22a736d7: 0 ms
+2025-11-27 12:01:55.533 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@60f70249: 4 ms
+2025-11-27 12:01:55.536 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6403e24c: 3 ms
+2025-11-27 12:01:55.543 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@9596ce8: 7 ms
+2025-11-27 12:01:55.543 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@75ae4a1f: 0 ms
+2025-11-27 13:02:15.019 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 13:02:15.022 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.024 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.024 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.025 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.025 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.026 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.026 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.029 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-11-27 13:02:15.035 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+2025-11-27 13:02:15.036 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.036 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.037 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.038 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.038 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.038 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.038 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.041 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.041 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.041 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.041 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.042 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-27 13:02:15.045 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-11-27 13:02:15.046 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.046 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.046 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:15.046 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:15.050 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--1173329187\testng-customsuite.xml
+
+2025-11-27 13:02:15.061 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 13:02:15.072 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 13:02:15.605 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 13:02:15.617 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 13:02:16.314 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 13:02:18.893 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 13:02:18.895 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 13:02:18.985 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 13:02:19.042 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 13:02:19.112 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 13:02:20.165 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 13:02:20.167 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 13:02:20.206 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 13:02:35.273 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 13:02:35.274 INFO  com.medworld.pages.LoginPage - Entering email: auto1764136480974@gmail.com
+2025-11-27 13:02:47.742 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 13:02:47.743 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 13:02:47.782 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 13:02:47.817 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 13:02:47.888 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@642f9a77: 48 ms
+2025-11-27 13:02:47.900 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1687eb01: 12 ms
+2025-11-27 13:02:47.906 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@561b7d53: 6 ms
+2025-11-27 13:02:47.913 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@25aeb5ac: 7 ms
+2025-11-27 13:02:47.920 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2f84acf7: 6 ms
+2025-11-27 13:02:47.921 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@291373d3: 0 ms
+2025-11-27 13:02:54.093 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.095 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.096 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.096 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.097 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.097 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.097 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.097 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.100 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-11-27 13:02:54.106 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-11-27 13:02:54.107 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.107 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.107 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.107 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.108 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.108 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.109 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.109 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.109 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.109 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.111 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.111 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.111 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.111 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.112 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.114 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-27 13:02:54.116 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.116 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.116 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-27 13:02:54.116 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-27 13:02:54.120 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse--900480920\testng-customsuite.xml
+
+2025-11-27 13:02:54.130 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-11-27 13:02:54.143 INFO  com.medworld.base.BaseTest - Initializing Chrome Driver via WebDriverManager
+2025-11-27 13:02:54.388 INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 13:02:54.400 INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\USER\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 13:02:55.164 INFO  com.medworld.base.BaseTest - Browser launched & maximized successfully.
+2025-11-27 13:02:57.289 INFO  com.medworld.tests.LoginTest - ===== Starting TC01_validLogin =====
+2025-11-27 13:02:57.291 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 13:02:57.387 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 13:02:57.458 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 13:02:57.539 INFO  com.medworld.pages.LoginPage - Checking login success...
+2025-11-27 13:02:58.096 INFO  com.medworld.tests.LoginTest - Login success result: true
+2025-11-27 13:02:58.096 INFO  com.medworld.pages.LoginPage - Opening profile menu...
+2025-11-27 13:02:58.167 INFO  com.medworld.pages.LoginPage - Clicking Logout button...
+2025-11-27 13:02:58.260 INFO  com.medworld.pages.LoginPage - Confirming logout...
+2025-11-27 13:02:58.347 INFO  com.medworld.tests.LoginTest - ===== TC01_validLogin Completed =====
+2025-11-27 13:02:58.351 INFO  com.medworld.tests.LoginTest - ===== Starting TC02_unverifiedEmail =====
+2025-11-27 13:02:58.351 INFO  com.medworld.pages.LoginPage - Entering email: auto1764136480974@gmail.com
+2025-11-27 13:02:58.436 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 13:02:58.506 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 13:02:58.561 INFO  com.medworld.pages.LoginPage - Checking verification warning...
+2025-11-27 13:02:59.600 INFO  com.medworld.tests.LoginTest - Verification warning displayed: true
+2025-11-27 13:02:59.600 INFO  com.medworld.tests.LoginTest - ===== TC02_unverifiedEmail Completed =====
+2025-11-27 13:02:59.600 INFO  com.medworld.tests.LoginTest - ===== Starting TC03_invalidPassword =====
+2025-11-27 13:02:59.600 INFO  com.medworld.pages.LoginPage - Entering email: endeavoursuper123@outlook.com
+2025-11-27 13:02:59.664 INFO  com.medworld.pages.LoginPage - Entering password: *****
+2025-11-27 13:02:59.705 INFO  com.medworld.pages.LoginPage - Clicking Login button...
+2025-11-27 13:02:59.756 INFO  com.medworld.pages.LoginPage - Checking invalid credentials warning...
+2025-11-27 13:03:00.289 INFO  com.medworld.tests.LoginTest - Invalid credentials message displayed: true
+2025-11-27 13:03:00.289 INFO  com.medworld.tests.LoginTest - ===== TC03_invalidPassword Completed =====
+2025-11-27 13:03:00.289 INFO  com.medworld.base.BaseTest - Closing browser...
+2025-11-27 13:03:00.429 INFO  com.medworld.base.BaseTest - Browser closed successfully.
+2025-11-27 13:03:00.496 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@7bca6fac: 49 ms
+2025-11-27 13:03:00.497 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@702c436b: 1 ms
+2025-11-27 13:03:00.501 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4dc8c0ea: 4 ms
+2025-11-27 13:03:00.504 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4f3e7344: 3 ms
+2025-11-27 13:03:00.509 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3db663d0: 5 ms
+2025-11-27 13:03:00.511 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@73fc518f: 0 ms
